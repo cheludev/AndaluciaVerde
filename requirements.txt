@@ -1,0 +1,11 @@
+streamlit
+folium
+geopandas
+psycopg2
+shapely
+pyproj
+watchdog
+psycopg2-binary 
+sqlalchemy 
+geoalchemy2
+requests
