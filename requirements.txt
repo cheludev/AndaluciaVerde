@@ -1,11 +1,8 @@
 streamlit
-folium
 geopandas
-psycopg2
-shapely
-pyproj
-watchdog
-psycopg2-binary 
-sqlalchemy 
+folium
+streamlit-folium
+sqlalchemy
 geoalchemy2
+psycopg2-binary
 requests
